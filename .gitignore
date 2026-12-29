@@ -1,0 +1,12 @@
+# Local exports and private test material
+*.docx
+*.xlsx
+*.csv
+*.tsv
+*.log
+*.txt
+.env
+.env.*
+node_modules/
+.DS_Store
+Thumbs.db
